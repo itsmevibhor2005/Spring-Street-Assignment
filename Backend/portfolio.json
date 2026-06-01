@@ -1,0 +1,12 @@
+[
+  { "ticker": "AAPL", "weight": 15 },
+  { "ticker": "MSFT", "weight": 14 },
+  { "ticker": "GOOGL", "weight": 12 },
+  { "ticker": "AMZN", "weight": 10 },
+  { "ticker": "NVDA", "weight": 10 },
+  { "ticker": "META", "weight": 8 },
+  { "ticker": "TSLA", "weight": 7 },
+  { "ticker": "ASML", "weight": 8 },
+  { "ticker": "TSM", "weight": 8 },
+  { "ticker": "SAP", "weight": 8 }
+]
