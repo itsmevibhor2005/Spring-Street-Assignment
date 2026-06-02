@@ -275,11 +275,9 @@ http://127.0.0.1:8000/docs
 
 ## Backend Documentation
 
-Detailed backend architecture, API documentation, schema explanations, and design decisions are available in:
+Detailed backend architecture and API documentation are available in:
 
-```txt
-Backend/README.md
-```
+[Backend README](./Backend/README.md)
 
 The backend README covers:
 
