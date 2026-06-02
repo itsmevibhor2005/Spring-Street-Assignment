@@ -130,7 +130,6 @@ def seed_price_history(
             detail="Product not found"
         )
 
-    # clear old rows
     db.query(PriceHistory).filter(
         PriceHistory.product_id == product.id
     ).delete()
